@@ -1,0 +1,421 @@
+body {
+    background: #f7f7f7;
+}
+
+
+/* =========================
+   HERO LOGROS
+========================= */
+
+.logrosHero {
+
+    background: linear-gradient(135deg, #C62828, #F9A825);
+
+    color: white;
+
+    padding: 100px 20px;
+
+    margin-top: 80px;
+
+    text-align: center;
+
+}
+
+
+.logrosHero h1 {
+
+    font-size: 3rem;
+
+    font-weight: 900;
+
+}
+
+
+.logrosHero p {
+
+    font-size: 1.2rem;
+
+    opacity: .95;
+
+}
+
+
+
+/* =========================
+   TITULO
+========================= */
+
+
+.tituloSeccion {
+
+    font-weight: 800;
+
+    color: #C62828;
+
+}
+
+
+
+/* =========================
+   PANEL PROGRESO
+========================= */
+
+
+.panelProgreso {
+
+    background: white;
+
+    max-width: 600px;
+
+    margin: auto;
+
+    padding: 25px;
+
+    border-radius: 25px;
+
+    box-shadow:
+        0 10px 30px rgba(0, 0, 0, .18);
+
+    color: #333;
+
+}
+
+
+
+.panelProgreso h3 {
+
+    color: #C62828;
+
+    font-weight: 900;
+
+}
+
+
+.panelProgreso strong {
+
+    color: #F57C00;
+
+    font-size: 1.2rem;
+
+}
+
+
+/* Barra */
+
+.progress {
+
+    height: 25px;
+
+    border-radius: 20px;
+
+    overflow: hidden;
+
+    background: #eeeeee;
+
+}
+
+
+.progress-bar {
+
+    background:
+
+        linear-gradient(90deg,
+            #C62828,
+            #F9A825);
+
+    font-weight: bold;
+
+    transition: 1s;
+
+}
+
+
+
+
+/* =========================
+   TARJETAS DE LOGROS
+========================= */
+
+
+.logroCard {
+
+    height: 100%;
+
+    min-height: 230px;
+
+    padding: 30px;
+
+    border-radius: 20px;
+
+    text-align: center;
+
+    transition: .4s ease;
+
+    box-shadow:
+        0 10px 25px rgba(0, 0, 0, .12);
+
+    position: relative;
+
+    overflow: hidden;
+
+}
+
+
+
+/* Contenido encima del brillo */
+
+.logroCard>* {
+
+    position: relative;
+
+    z-index: 2;
+
+}
+
+
+
+/* Brillo */
+
+.logroCard::before {
+
+    content: "";
+
+    position: absolute;
+
+    top: -50%;
+
+    left: -50%;
+
+    width: 200%;
+
+    height: 200%;
+
+    background:
+
+        linear-gradient(120deg,
+            transparent,
+            rgba(255, 255, 255, .3),
+            transparent);
+
+
+    transform: rotate(25deg);
+
+    animation: brillo 4s linear infinite;
+
+}
+
+
+@keyframes brillo {
+
+
+    0% {
+
+        transform:
+            translateX(-100%) rotate(25deg);
+
+    }
+
+
+    100% {
+
+        transform:
+            translateX(100%) rotate(25deg);
+
+    }
+
+
+}
+
+
+
+/* Activos */
+
+.desbloqueado {
+
+    background: white;
+
+    border: 3px solid #2E7D32;
+
+}
+
+
+
+/* Bloqueados */
+
+.bloqueado {
+
+    background: #eaeaea;
+
+    filter: grayscale(1);
+
+    opacity: .6;
+
+}
+
+
+
+
+.logroCard:hover {
+
+    transform:
+        translateY(-12px) scale(1.04);
+
+
+    box-shadow:
+        0 20px 40px rgba(0, 0, 0, .25);
+
+}
+
+
+
+
+.logroCard h3 {
+
+    font-weight: 900;
+
+    color: #C62828;
+
+    margin-bottom: 10px;
+
+}
+
+
+
+.logroCard p {
+
+    font-size: .95rem;
+
+}
+
+
+
+/* =========================
+   ICONOS
+========================= */
+
+
+.iconoLogro {
+
+    font-size: 55px;
+
+    margin-bottom: 15px;
+
+    animation:
+        flotar 3s ease-in-out infinite;
+
+}
+
+
+
+@keyframes flotar {
+
+
+    0% {
+
+        transform: translateY(0);
+
+    }
+
+
+    50% {
+
+        transform: translateY(-8px);
+
+    }
+
+
+    100% {
+
+        transform: translateY(0);
+
+    }
+
+}
+
+
+
+.desbloqueado .iconoLogro {
+
+    filter:
+        drop-shadow(0 5px 8px rgba(249, 168, 37, .5));
+
+}
+
+
+
+.bloqueado .iconoLogro {
+
+    opacity: .5;
+
+}
+
+
+
+
+/* =========================
+   BADGE
+========================= */
+
+
+.badgeLogro {
+
+    position: absolute;
+
+    top: 15px;
+
+    right: 15px;
+
+    background: #F9A825;
+
+    color: #000;
+
+    padding: 5px 10px;
+
+    border-radius: 20px;
+
+    font-size: 12px;
+
+    font-weight: bold;
+
+}
+
+
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+
+@media(max-width:768px) {
+
+
+    .logrosHero h1 {
+
+        font-size: 2.2rem;
+
+    }
+
+
+    .logroCard {
+
+        padding: 20px;
+
+    }
+
+
+    .panelProgreso {
+
+        padding: 20px;
+
+    }
+
+
+    .iconoLogro {
+
+        font-size: 45px;
+
+    }
+
+
+}

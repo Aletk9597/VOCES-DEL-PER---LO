@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Mapa | Voces del Perú</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link rel="stylesheet" href="../css/estilos.css">
+    <link rel="stylesheet" href="../css/mapa.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="icon" type="image/png" href="../assets/icons/logoicon.ico">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top menuPrincipal">
+
+        <div class="container">
+
+            <a class="navbar-brand d-flex align-items-center" href="../index.html">
+                <img src="../assets/img/logo.png" class="logo">
+
+                <div class="ms-3">
+                    <h3>VOCES DEL PERÚ</h3>
+                    <small>Lenguas Originarias</small>
+                </div>
+            </a>
+
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item"><a class="nav-link" href="../index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="lenguas.html">Lenguas</a></li>
+                    <li class="nav-item"><a class="nav-link" href="aprender.html">Aprender</a></li>
+                    <li class="nav-item"><a class="nav-link" href="audios.html">Audios</a></li>
+                    <li class="nav-item"><a class="nav-link" href="juegos.html">Juegos</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="mapa.html">Mapa</a></li>
+                    <li class="nav-item"><a class="nav-link" href="logros.html">Logros</a></li>
+                    <li class="nav-item"><a class="nav-link" href="cultura.html">Cultura</a></li>
+                    <li class="nav-item"><a class="nav-link" href="diccionario.html">Diccionario</a></li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+    <section class="mapaHeader text-center" style="margin-top:120px">
+
+        <div class="container">
+
+            <h2 class="tituloSeccion">🗺️ Mapa de Lenguas Originarias</h2>
+            <p>Explora dónde se hablan las lenguas del Perú</p>
+
+        </div>
+
+    </section>
+    <section class="py-4">
+        <div class="container text-center">
+
+            <img src="../assets/img/mapa.png" alt="Mapa de lenguas del Perú" class="img-fluid mapaImagen">
+
+        </div>
+    </section>
+
+    <section class="py-4">
+
+        <div class="container">
+
+            <div id="mapa" class="mapaBox"></div>
+
+        </div>
+
+    </section>
+<!-- ===============================
+     LENGUAS DESTACADAS
+================================ -->
+
+<section class="py-5">
+
+    <div class="container">
+
+        <div class="text-center mb-5">
+
+            <h2 class="tituloSeccion">
+                🌎 Lenguas originarias del Perú
+            </h2>
+
+            <p>
+                Explora la diversidad lingüística y cultural de nuestros pueblos.
+            </p>
+
+        </div>
+
+
+        <div class="row g-4 text-center">
+
+
+            <!-- QUECHUA -->
+
+            <div class="col-md-4">
+
+                <div class="regionLengua">
+
+                    <i class="fa-solid fa-mountain"></i>
+
+                    <h3>
+                        Quechua
+                    </h3>
+
+                    <span class="subtitulo">
+                        Andes
+                    </span>
+
+                    <p>
+                        🏔 Lengua ancestral andina
+                    </p>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- AIMARA -->
+
+            <div class="col-md-4">
+
+                <div class="regionLengua">
+
+                    <i class="fa-solid fa-sun"></i>
+
+                    <h3>
+                        Aimara
+                    </h3>
+
+                    <span class="subtitulo">
+                        Puno
+                    </span>
+
+                    <p>
+                        🌅 Cultura del altiplano peruano
+                    </p>
+
+                </div>
+
+            </div>
+
+
+
+
+            <!-- ASHANINKA -->
+
+            <div class="col-md-4">
+
+                <div class="regionLengua">
+
+                    <i class="fa-solid fa-tree"></i>
+
+                    <h3>
+                        Asháninka
+                    </h3>
+
+                    <span class="subtitulo">
+                        Selva Central
+                    </span>
+
+                    <p>
+                        🌳 Pueblo amazónico originario
+                    </p>
+
+                </div>
+
+            </div>
+
+
+
+
+            <!-- AWAJUN -->
+
+            <div class="col-md-4">
+
+                <div class="regionLengua">
+
+                    <i class="fa-solid fa-leaf"></i>
+
+                    <h3>
+                        Awajún
+                    </h3>
+
+                    <span class="subtitulo">
+                        Amazonas
+                    </span>
+
+                    <p>
+                        🌿 Tradición y conexión natural
+                    </p>
+
+                </div>
+
+            </div>
+
+
+
+
+            <!-- SHIPIBO -->
+
+            <div class="col-md-4">
+
+                <div class="regionLengua">
+
+                    <i class="fa-solid fa-palette"></i>
+
+                    <h3>
+                        Shipibo-Konibo
+                    </h3>
+
+                    <span class="subtitulo">
+                        Ucayali
+                    </span>
+
+                    <p>
+                        🎨 Arte y cultura amazónica
+                    </p>
+
+                </div>
+
+            </div>
+
+
+
+
+            <!-- DIVERSIDAD -->
+
+            <div class="col-md-4">
+
+                <div class="regionLengua">
+
+                    <i class="fa-solid fa-earth-americas"></i>
+
+                    <h3>
+                        Diversidad Cultural
+                    </h3>
+
+                    <span class="subtitulo">
+                        Perú
+                    </span>
+
+                    <p>
+                        🇵🇪 Patrimonio vivo de nuestras comunidades
+                    </p>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+
+    </div>
+
+
+</section>
+
+    <!-- ================= FOOTER (IGUAL AL INDEX) ================= -->
+    <footer class="footer">
+
+        <div class="container">
+
+            <div class="row gy-4">
+
+                <div class="col-lg-4">
+
+                    <img src="../assets/img/logo.png" class="footerLogo">
+
+                    <h3>VOCES DEL PERÚ</h3>
+
+                    <p>
+                        Plataforma educativa dedicada a la preservación de las lenguas originarias del Perú.
+                    </p>
+
+                </div>
+
+                <div class="col-lg-2">
+
+                    <h4>Explorar</h4>
+
+                    <ul>
+                        <li><a href="../index.html">Inicio</a></li>
+                        <li><a href="lenguas.html">Lenguas</a></li>
+                        <li><a href="aprender.html">Aprender</a></li>
+                        <li><a href="audios.html">Audios</a></li>
+                        <li><a href="juegos.html">Juegos</a></li>
+                    </ul>
+
+                </div>
+
+                <div class="col-lg-2">
+
+                    <h4>Más</h4>
+
+                    <ul>
+                        <li><a href="mapa.html">Mapa</a></li>
+                        <li><a href="logros.html">Logros</a></li>
+                        <li><a href="cultura.html">Cultura</a></li>
+                    </ul>
+
+                </div>
+
+                <div class="col-lg-4">
+
+                    <h4>Contáctanos</h4>
+
+                    <p>vocesdelperu@educacion.pe</p>
+
+                </div>
+
+            </div>
+
+            <hr>
+
+            <div class="text-center">
+                © 2026 Voces del Perú. Proyecto Educativo sobre Lenguas Originarias del Perú. Todos los Derechos
+                Reservados.
+            </div>
+
+        </div>
+
+    </footer>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="../js/mapa.js"></script>
+    <script src="../js/progreso.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>

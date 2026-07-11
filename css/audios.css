@@ -1,0 +1,646 @@
+.bannerAudios {
+
+    padding: 170px 0 100px;
+
+    background: linear-gradient(rgba(0, 0, 0, .65), rgba(0, 0, 0, .65)),
+        url("../assets/img/audios.jpg") center/cover;
+
+    color: #fff;
+
+}
+
+.bannerAudios h1 {
+
+    font-size: 55px;
+    font-weight: 800;
+    margin-bottom: 20px;
+
+}
+
+.bannerAudios p {
+
+    font-size: 20px;
+    line-height: 1.8;
+    max-width: 650px;
+
+}
+
+.personajeAudio {
+
+    max-width: 420px;
+    width: 100%;
+    animation: flotar 4s ease-in-out infinite;
+
+}
+
+@keyframes flotar {
+
+    0% {
+
+        transform: translateY(0);
+
+    }
+
+    50% {
+
+        transform: translateY(-12px);
+
+    }
+
+    100% {
+
+        transform: translateY(0);
+
+    }
+
+}
+
+/*==============================
+    PROGRESO
+==============================*/
+
+.progresoGeneral {
+
+    background: #FFF8E1;
+
+}
+
+.progress {
+
+    height: 28px;
+
+    border-radius: 50px;
+
+    overflow: hidden;
+
+}
+
+.progress-bar {
+
+    font-size: 15px;
+
+    font-weight: 700;
+
+}
+
+.insigniaRapida {
+
+    display: inline-block;
+
+    padding: 18px 30px;
+
+    background: linear-gradient(135deg, #C62828, #F57C00);
+
+    color: white;
+
+    border-radius: 50px;
+
+    font-weight: 700;
+
+    box-shadow: 0 12px 25px rgba(0, 0, 0, .15);
+
+}
+
+/*==============================
+    SELECTOR DE LENGUAS
+==============================*/
+
+.selectorAudios {
+
+    background: #fff;
+
+}
+
+.lenguaAudio {
+
+    background: white;
+
+    border-radius: 20px;
+
+    padding: 25px;
+
+    cursor: pointer;
+
+    transition: .4s;
+
+    box-shadow: 0 10px 25px rgba(0, 0, 0, .08);
+
+    height: 100%;
+
+}
+
+.lenguaAudio:hover {
+
+    transform: translateY(-8px);
+
+}
+
+.lenguaAudio img {
+
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+
+}
+
+.lenguaAudio h4 {
+
+    font-weight: 700;
+
+}
+
+.lenguaAudio.activa {
+
+    background: linear-gradient(135deg, #C62828, #F57C00);
+    color: white;
+
+}
+
+/*==============================
+    BIBLIOTECA DE AUDIOS
+==============================*/
+
+.bibliotecaAudios {
+
+    background: #f8f9fa;
+
+}
+
+.cardAudio {
+
+    background: #fff;
+
+    border-radius: 25px;
+
+    padding: 30px;
+
+    text-align: center;
+
+    transition: .4s;
+
+    height: 100%;
+
+    box-shadow: 0 10px 25px rgba(0, 0, 0, .08);
+
+    position: relative;
+
+    overflow: hidden;
+
+}
+
+.cardAudio::before {
+
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 6px;
+
+    background: linear-gradient(90deg, #C62828, #F57C00, #F9A825);
+
+}
+
+.cardAudio:hover {
+
+    transform: translateY(-12px);
+
+    box-shadow: 0 18px 40px rgba(0, 0, 0, .18);
+
+}
+
+.iconoAudio {
+
+    width: 90px;
+
+    height: 90px;
+
+    margin: auto;
+
+    border-radius: 50%;
+
+    background: linear-gradient(135deg, #C62828, #F57C00);
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    color: white;
+
+    font-size: 35px;
+
+    margin-bottom: 20px;
+
+    transition: .4s;
+
+}
+
+.cardAudio:hover .iconoAudio {
+
+    transform: rotate(15deg) scale(1.1);
+
+}
+
+.cardAudio h3 {
+
+    font-size: 26px;
+
+    font-weight: 700;
+
+    color: #C62828;
+
+    margin-bottom: 10px;
+
+}
+
+.traduccion {
+
+    font-size: 18px;
+
+    color: #555;
+
+    margin-bottom: 10px;
+
+}
+
+.idioma {
+
+    display: inline-block;
+
+    background: #FFF3CD;
+
+    color: #8a5a00;
+
+    padding: 8px 18px;
+
+    border-radius: 30px;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    margin-bottom: 20px;
+
+}
+
+.cardAudio audio {
+
+    display: none;
+
+}
+
+.cardAudio .btn {
+
+    border-radius: 40px;
+
+    padding: 12px;
+
+    font-weight: 600;
+
+    transition: .3s;
+
+}
+
+.cardAudio .btn:hover {
+
+    transform: translateY(-3px);
+
+}
+
+.cardAudio.reproduciendo {
+
+    border: 3px solid #2E7D32;
+
+    animation: latido 1s infinite;
+
+}
+
+@keyframes latido {
+
+    0% {
+
+        transform: scale(1);
+
+    }
+
+    50% {
+
+        transform: scale(1.02);
+
+    }
+
+    100% {
+
+        transform: scale(1);
+
+    }
+
+}
+
+/*==============================
+    ESTADÍSTICAS
+==============================*/
+
+.estadisticasAudios {
+
+    background: linear-gradient(135deg, #C62828, #F57C00);
+
+    color: #fff;
+
+}
+
+.estadisticaAudio {
+
+    background: rgba(255, 255, 255, .12);
+
+    backdrop-filter: blur(8px);
+
+    border-radius: 20px;
+
+    padding: 35px 20px;
+
+    transition: .4s;
+
+    height: 100%;
+
+}
+
+.estadisticaAudio:hover {
+
+    transform: translateY(-10px);
+
+    background: rgba(255, 255, 255, .20);
+
+}
+
+.estadisticaAudio i {
+
+    font-size: 45px;
+
+    color: #FFD54F;
+
+    margin-bottom: 15px;
+
+}
+
+.estadisticaAudio h2 {
+
+    font-size: 42px;
+
+    font-weight: 800;
+
+    margin-bottom: 10px;
+
+}
+
+.estadisticaAudio p {
+
+    margin: 0;
+
+    font-size: 18px;
+
+}
+
+
+/*==============================
+    REPRODUCTOR GENERAL
+==============================*/
+
+.reproductorGeneral {
+
+    background: #FFF8E1;
+
+}
+
+.reproductorCaja {
+
+    background: #fff;
+
+    border-radius: 25px;
+
+    padding: 35px;
+
+    box-shadow: 0 12px 30px rgba(0, 0, 0, .10);
+
+}
+
+.reproductorCaja h3 {
+
+    color: #C62828;
+
+    font-weight: 700;
+
+    margin-bottom: 10px;
+
+}
+
+.reproductorCaja p {
+
+    color: #666;
+
+    margin-bottom: 0;
+
+}
+
+
+/*==============================
+    CTA FINAL
+==============================*/
+
+.ctaAudios {
+
+    background: linear-gradient(135deg, #2E7D32, #43A047);
+
+    color: #fff;
+
+}
+
+.ctaAudios h2 {
+
+    font-size: 42px;
+
+    font-weight: 800;
+
+    margin-bottom: 20px;
+
+}
+
+.ctaAudios p {
+
+    max-width: 700px;
+    margin: auto;
+    margin-bottom: 30px;
+    font-size: 19px;
+    line-height: 1.8;
+
+}
+
+@media(max-width:991px) {
+
+    .bannerAudios {
+
+        padding: 140px 0 70px;
+        text-align: center;
+
+    }
+
+    .bannerAudios h1 {
+
+        font-size: 40px;
+
+    }
+
+    .personajeAudio {
+
+        margin-top: 40px;
+        max-width: 300px;
+
+    }
+
+    .lenguaAudio {
+
+        margin-bottom: 20px;
+
+    }
+
+    .reproductorCaja {
+
+        text-align: center;
+
+    }
+
+    .reproductorCaja .btn {
+
+        margin-top: 20px;
+
+        width: 100%;
+
+    }
+
+}
+
+@media(max-width:768px) {
+
+    .bannerAudios h1 {
+
+        font-size: 32px;
+
+    }
+
+    .bannerAudios p {
+
+        font-size: 17px;
+
+    }
+
+    .cardAudio {
+
+        padding: 25px;
+
+    }
+
+    .cardAudio h3 {
+
+        font-size: 22px;
+
+    }
+
+    .estadisticaAudio {
+
+        margin-bottom: 20px;
+
+    }
+
+    .ctaAudios h2 {
+
+        font-size: 30px;
+
+    }
+
+    .ctaAudios p {
+
+        font-size: 16px;
+
+    }
+
+}
+
+@media(max-width:576px) {
+
+    .iconoAudio {
+
+        width: 70px;
+
+        height: 70px;
+
+        font-size: 28px;
+
+    }
+
+    .lenguaAudio img {
+
+        width: 70px;
+
+        height: 70px;
+
+    }
+
+    .progress {
+
+        height: 22px;
+
+    }
+
+    .progress-bar {
+
+        font-size: 12px;
+
+    }
+
+}
+
+.cardAudio.reproduciendo {
+
+    border: 3px solid #28a745;
+
+    transform: translateY(-8px);
+
+    box-shadow: 0 15px 35px rgba(40, 167, 69, .35);
+
+}
+
+.cardAudio.reproduciendo .iconoAudio {
+
+    animation: latido .9s infinite;
+    color: #28a745;
+
+}
+
+@keyframes latido {
+
+    0% {
+
+        transform: scale(1);
+
+    }
+
+    50% {
+
+        transform: scale(1.25);
+
+    }
+
+    100% {
+
+        transform: scale(1);
+
+    }
+
+}

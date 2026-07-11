@@ -1,0 +1,564 @@
+/* =====================================
+   VOCES DEL PERÚ - JUEGOS
+===================================== */
+
+
+body {
+
+    background: #f8f9fa;
+
+}
+
+
+
+/* =====================================
+   TARJETAS PRINCIPALES DE JUEGOS
+===================================== */
+
+
+.cardJuego {
+
+    position: relative;
+    border-radius: 20px;
+    overflow: hidden;
+    background: white;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    transition: .4s;
+
+}
+
+
+
+.cardJuego:hover {
+
+    transform: translateY(-10px);
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.25);
+
+}
+
+
+
+.cardJuego img {
+
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    transition: .5s;
+
+}
+
+
+
+.cardJuego:hover img {
+
+    transform: scale(1.08);
+
+}
+
+
+
+
+.contenidoJuego {
+
+    padding: 20px;
+    text-align: center;
+
+}
+
+
+
+.contenidoJuego h4 {
+
+    font-weight: 800;
+    color: #C62828;
+    margin-bottom: 10px;
+
+}
+
+
+
+.contenidoJuego p {
+
+    color: #555;
+    font-size: 14px;
+
+}
+
+
+
+
+/* =====================================
+   BOTONES
+===================================== */
+
+
+.btnOpcion {
+
+
+    background: linear-gradient(135deg,
+            #C62828,
+            #F57C00);
+
+
+    color: white !important;
+
+    border: none;
+
+    padding: 10px 20px;
+
+    border-radius: 30px;
+
+    font-weight: bold;
+
+    transition: .3s;
+
+
+}
+
+
+
+.btnOpcion:hover {
+
+
+    transform: translateY(-5px);
+
+    box-shadow:
+        0 10px 20px rgba(0, 0, 0, .2);
+
+
+}
+
+
+
+
+/* =====================================
+   ZONA DEL JUEGO
+===================================== */
+
+
+#zonaJuego {
+
+
+    min-height: 250px;
+
+    padding: 25px;
+
+    background: white;
+
+    border-radius: 20px;
+
+    box-shadow:
+        0 10px 25px rgba(0, 0, 0, .1);
+
+
+}
+
+
+
+/* CONTENEDOR INTERNO */
+
+
+.juegoActivo {
+
+
+    animation:
+        aparecer .5s ease;
+
+
+}
+
+
+
+@keyframes aparecer {
+
+
+    from {
+
+        opacity: 0;
+
+        transform:
+            translateY(30px);
+
+    }
+
+
+    to {
+
+        opacity: 1;
+
+        transform:
+            translateY(0);
+
+    }
+
+
+}
+
+
+
+
+.juegoActivo h3 {
+
+
+    color: #C62828;
+
+    font-weight: 800;
+
+
+}
+
+
+
+
+/* =====================================
+   CARTAS MEMORIA
+===================================== */
+
+
+#tableroMemoria {
+
+
+    margin-top: 25px;
+
+}
+
+
+
+.cartaJuego {
+
+
+    height: 120px;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+
+    background:
+
+        linear-gradient(135deg,
+            #fff3e0,
+            #ffe0b2);
+
+
+    border:
+
+        3px solid #F57C00;
+
+
+    border-radius: 18px;
+
+
+    font-size: 25px;
+
+
+    font-weight: bold;
+
+
+    color: #C62828;
+
+
+    cursor: pointer;
+
+
+    transition: .4s;
+
+
+    box-shadow:
+        0 8px 15px rgba(0, 0, 0, .15);
+
+
+}
+
+
+
+
+.cartaJuego:hover {
+
+
+    transform:
+
+        rotateY(10deg) scale(1.05);
+
+
+    background: #ffcc80;
+
+
+}
+
+
+
+/* =====================================
+   RESPUESTAS TRIVIA
+===================================== */
+
+
+.opcionTrivia {
+
+
+    width: 100%;
+
+    margin-top: 10px;
+
+
+    background: white;
+
+
+    border: 2px solid #C62828;
+
+
+    padding: 12px;
+
+
+    border-radius: 30px;
+
+
+    font-weight: bold;
+
+
+    transition: .3s;
+
+
+}
+
+
+
+.opcionTrivia:hover {
+
+
+    background: #C62828;
+
+    color: white;
+
+
+}
+
+
+
+
+/* =====================================
+   INPUT COMPLETAR PALABRA
+===================================== */
+
+
+#respuestaPalabra {
+
+
+    max-width: 400px;
+
+    margin: auto;
+
+    border-radius: 20px;
+
+    border: 2px solid #F57C00;
+
+    padding: 12px;
+
+
+}
+
+
+
+#respuestaPalabra:focus {
+
+
+    box-shadow:
+        0 0 10px rgba(198, 40, 40, .3);
+
+
+}
+
+
+
+/* =====================================
+   PANEL DE PROGRESO
+===================================== */
+
+
+#nivelJugador {
+
+
+    color: #C62828;
+
+    font-weight: bold;
+
+
+}
+
+
+
+.progress {
+
+
+    height: 25px;
+
+    border-radius: 20px;
+
+    overflow: hidden;
+
+
+}
+
+
+
+.progress-bar {
+
+
+    background:
+
+        linear-gradient(90deg,
+            #C62828,
+            #F57C00);
+
+
+    font-weight: bold;
+
+
+}
+
+
+
+
+/* =====================================
+   MENSAJES
+===================================== */
+
+
+.alert {
+
+
+    border-radius: 15px;
+
+    font-weight: bold;
+
+
+}
+
+
+
+
+
+/* =====================================
+   FOOTER AJUSTE
+===================================== */
+
+
+.footer {
+
+
+    margin-top: 50px;
+
+}
+
+
+
+
+/* =====================================
+   RESPONSIVE
+===================================== */
+
+
+@media(max-width:768px) {
+
+
+    .cardJuego img {
+
+
+        height: 160px;
+
+
+    }
+
+    .contenidoJuego h4 {
+
+
+        font-size: 18px;
+
+
+    }
+
+    .cartaJuego {
+
+
+        height: 90px;
+
+        font-size: 20px;
+
+
+    }
+
+}
+
+/* =====================================
+   SELECTOR DE LENGUAS
+===================================== */
+
+
+.selectorLengua {
+
+    background: white;
+
+    padding: 25px;
+
+    border-radius: 20px;
+
+    box-shadow:
+        0 10px 25px rgba(0, 0, 0, .12);
+
+}
+
+
+
+.selectorLengua h4 {
+
+    color: #C62828;
+
+    font-weight: 800;
+
+}
+
+
+
+.btnLengua {
+
+
+    border-radius: 30px;
+
+    padding: 10px 22px;
+
+    border: 2px solid #C62828;
+
+    background: white;
+
+    color: #C62828;
+
+    font-weight: bold;
+
+    transition: .3s;
+
+
+}
+
+
+
+.btnLengua:hover,
+.btnLengua.activa {
+
+
+    background:
+
+        linear-gradient(135deg,
+            #C62828,
+            #F57C00);
+
+
+    color: white;
+
+
+    transform:
+        translateY(-3px);
+
+
+}

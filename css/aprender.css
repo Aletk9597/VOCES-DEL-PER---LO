@@ -1,0 +1,437 @@
+/* Evitar que el header fijo tape contenido */
+body {
+    padding-top: 90px;
+    background: #FFF8E1;
+    font-family: 'Poppins', sans-serif;
+}
+
+.bannerAprender {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(135deg, #C62828, #F57C00, #F9A825);
+    color: white;
+    position: relative;
+    overflow: hidden;
+}
+
+/* efecto decorativo */
+.bannerAprender::before {
+    content: "";
+    position: absolute;
+    width: 400px;
+    height: 400px;
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 50%;
+    top: -150px;
+    left: -150px;
+}
+
+.bannerAprender::after {
+    content: "";
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    background: rgba(255, 255, 255, 0.06);
+    border-radius: 50%;
+    bottom: -120px;
+    right: -120px;
+}
+
+.bannerAprender h1 {
+    font-size: 3.2rem;
+    font-weight: 900;
+    animation: subir 1s ease;
+}
+
+.bannerAprender p {
+    font-size: 1.1rem;
+    max-width: 600px;
+    opacity: 0.95;
+}
+
+.personajeAprender {
+    max-height: 420px;
+    animation: flotar 4s ease-in-out infinite;
+}
+
+.btnExplorar {
+    background: #fff !important;
+    color: #C62828 !important;
+    font-weight: bold;
+    padding: 12px 25px;
+    border-radius: 40px;
+    transition: .4s;
+    border: none;
+}
+
+.btnExplorar:hover {
+    transform: translateY(-5px);
+    background: #ffe0b2 !important;
+}
+
+.lengua,
+.lenguaActiva {
+
+    cursor: pointer;
+    transition: .45s;
+    border-radius: 20px;
+    overflow: hidden;
+
+}
+
+.lengua img,
+.lenguaActiva img {
+
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 15px;
+
+}
+
+.lengua:hover {
+
+    transform: translateY(-10px);
+
+}
+
+.lenguaActiva {
+
+    border: 4px solid #F9A825;
+    transform: scale(1.05);
+
+}
+
+.palabra {
+    background: white;
+    padding: 25px;
+    border-radius: 18px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    transition: .4s;
+    text-align: center;
+}
+
+.palabra:hover {
+    transform: translateY(-8px);
+}
+
+.palabra h3 {
+    color: #C62828;
+    font-weight: 800;
+}
+
+.siguientePaso {
+
+    background: #FFF8E1;
+
+}
+
+.tarjetaAprendizaje {
+
+    background: #fff;
+    border-radius: 20px;
+    padding: 25px;
+    transition: .4s;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, .12);
+    height: 100%;
+
+}
+
+.tarjetaAprendizaje:hover {
+
+    transform: translateY(-10px);
+    box-shadow: 0 20px 35px rgba(0, 0, 0, .20);
+
+}
+
+.tarjetaAprendizaje h3 {
+
+    color: #C62828;
+    font-weight: 700;
+
+}
+
+.btnAudio {
+
+    width: 100%;
+    margin-top: 15px;
+    background: linear-gradient(135deg, #2E7D32, #43A047);
+    color: white;
+    border: none;
+    transition: .3s;
+
+}
+
+.btnAudio:hover {
+
+    transform: scale(1.05);
+    color: white;
+
+}
+
+.numeroCard {
+
+    background: white;
+    border-radius: 20px;
+    padding: 20px;
+    transition: .4s;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, .10);
+
+}
+
+.numeroCard:hover {
+
+    transform: translateY(-8px);
+
+}
+
+.numeroCard h2 {
+
+    color: #F57C00;
+    font-size: 45px;
+
+}
+
+.colorCard {
+    padding: 25px;
+    border-radius: 18px;
+    color: white;
+    transition: .4s;
+    font-weight: bold;
+}
+
+.colorCard {
+
+    border-radius: 20px;
+    padding: 35px;
+    color: white;
+    transition: .4s;
+
+}
+
+.colorCard:hover {
+
+    transform: scale(1.05);
+
+}
+
+.rojo {
+
+    background: #C62828;
+
+}
+
+.verde {
+
+    background: #2E7D32;
+
+}
+
+.amarillo {
+
+    background: #F9A825;
+
+    color: black;
+
+}
+
+.azul {
+
+    background: #1565C0;
+
+}
+
+.fondoClaro {
+    background: #FFF3E0;
+}
+
+.footer {
+    background: #2b1d13;
+    color: white;
+    padding: 70px 0 20px;
+}
+
+.footer a {
+    color: white;
+    text-decoration: none;
+}
+
+.footer a:hover {
+    color: #F9A825;
+}
+
+.redes a {
+    width: 40px;
+    height: 40px;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    background: #C62828;
+    border-radius: 50%;
+    margin-right: 8px;
+    transition: .3s;
+}
+
+.redes a:hover {
+    background: #F9A825;
+    transform: translateY(-5px);
+}
+
+.progresoGeneral {
+
+    background: linear-gradient(135deg, #fff8e1, #ffffff);
+
+}
+
+.progress {
+
+    height: 22px;
+    border-radius: 20px;
+    overflow: hidden;
+    background: #ddd;
+
+}
+
+.progress-bar {
+
+    background: linear-gradient(90deg, #C62828, #F57C00, #F9A825, #2E7D32);
+    font-weight: 700;
+
+}
+
+.insigniaRapida {
+
+    background: linear-gradient(135deg, #C62828, #F57C00);
+    color: #fff;
+    padding: 20px;
+    border-radius: 18px;
+    font-size: 22px;
+    font-weight: bold;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, .18);
+
+}
+
+
+
+@keyframes subir {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes flotar {
+    0% {
+        transform: translateY(0px);
+    }
+
+    50% {
+        transform: translateY(-15px);
+    }
+
+    100% {
+        transform: translateY(0px);
+    }
+}
+
+@media (max-width: 992px) {
+
+    .bannerAprender h1 {
+        font-size: 2.2rem;
+    }
+
+    .personajeAprender {
+        margin-top: 20px;
+        max-height: 300px;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .numeroCard {
+        margin-bottom: 15px;
+    }
+
+    .palabra {
+        margin-bottom: 15px;
+    }
+}
+
+.retoCaja {
+
+    background: linear-gradient(135deg, #C62828, #F57C00, #F9A825);
+    color: white;
+    padding: 50px;
+    border-radius: 25px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, .20);
+
+}
+
+/*==============================
+      PRONUNCIACIÓN
+==============================*/
+
+.pronunciacion {
+
+    background: #fff8e1;
+
+}
+
+.audioCard {
+
+    background: white;
+
+    border-radius: 20px;
+
+    padding: 30px;
+
+    text-align: center;
+
+    transition: .4s;
+
+    box-shadow: 0 10px 25px rgba(0, 0, 0, .12);
+
+    height: 100%;
+
+}
+
+.audioCard:hover {
+
+    transform: translateY(-10px);
+
+}
+
+.iconoAudio {
+
+    font-size: 55px;
+
+    color: #F57C00;
+
+    margin-bottom: 20px;
+
+    animation: pulsar 2s infinite;
+
+}
+
+@keyframes pulsar {
+
+    0%,
+    100% {
+
+        transform: scale(1);
+
+    }
+
+    50% {
+
+        transform: scale(1.2);
+
+    }
+
+}

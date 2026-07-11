@@ -1,0 +1,133 @@
+body {
+    background: #f7f7f7;
+}
+
+
+
+.diccionarioHero {
+
+    background: linear-gradient(135deg,
+            #1565C0,
+            #26A69A);
+
+    color: white;
+
+    padding: 100px 20px;
+
+    margin-top: 80px;
+
+    text-align: center;
+
+}
+
+
+
+.diccionarioHero h1 {
+
+    font-weight: 900;
+
+    font-size: 3rem;
+
+}
+
+
+
+.selectorIdiomas button {
+
+    margin: 5px;
+
+    background: #C62828;
+
+    color: white;
+
+    border-radius: 30px;
+
+    font-weight: bold;
+
+}
+
+
+
+.selectorIdiomas button:hover {
+
+    background: #F9A825;
+
+}
+
+
+
+.buscador {
+
+    border-radius: 30px;
+
+    padding: 15px;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, .15);
+
+}
+
+
+
+.tarjetaDiccionario {
+
+
+    background: white;
+
+    padding: 30px;
+
+    border-radius: 20px;
+
+    text-align: center;
+
+    box-shadow: 0 10px 25px rgba(0, 0, 0, .15);
+
+    transition: .3s;
+
+
+}
+
+
+
+.tarjetaDiccionario:hover {
+
+    transform: translateY(-10px);
+
+}
+
+
+
+.tarjetaDiccionario h3 {
+
+    color: #C62828;
+
+    font-weight: 900;
+
+}
+
+
+
+.tarjetaDiccionario h5 {
+
+    color: #555;
+
+}
+
+.btnAudio {
+
+    background: #2E7D32;
+
+    color: white;
+
+    border-radius: 30px;
+
+}
+
+@media(max-width:768px) {
+
+    .diccionarioHero h1 {
+
+        font-size: 2.2rem;
+
+    }
+
+}

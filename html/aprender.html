@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aprender | Voces del Perú</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Nunito:wght@300;400;700&display=swap">
+    <link rel="stylesheet" href="../css/estilos.css">
+    <link rel="stylesheet" href="../css/aprender.css">
+    <link rel="icon" type="image/png" href="../assets/icons/logoicon.ico">
+
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top menuPrincipal">
+
+        <div class="container">
+
+            <a class="navbar-brand d-flex align-items-center" href="../index.html">
+
+                <img src="../assets/img/logo.png" class="logo">
+
+                <div class="ms-3">
+
+                    <h3>VOCES DEL PERÚ</h3>
+
+                    <small>Aprende Lenguas Originarias</small>
+
+                </div>
+
+            </a>
+
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item"><a class="nav-link" href="../index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="lenguas.html">Lenguas</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="aprender.html">Aprender</a></li>
+                    <li class="nav-item"><a class="nav-link" href="audios.html">Audios</a></li>
+                    <li class="nav-item"><a class="nav-link" href="juegos.html">Juegos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="mapa.html">Mapa</a></li>
+                    <li class="nav-item"><a class="nav-link" href="logros.html">Logros</a></li>
+                    <li class="nav-item"><a class="nav-link" href="cultura.html">Cultura</a></li>
+                    <li class="nav-item"><a class="nav-link" href="diccionario.html">Diccionario</a></li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+    <!--================ BANNER =================-->
+
+    <section class="bannerAprender">
+
+        <div class="container">
+
+            <div class="row align-items-center">
+
+                <div class="col-lg-7">
+
+                    <span class="etiqueta">Aprende jugando</span>
+
+                    <h1>Aprende las Lenguas Originarias del Perú</h1>
+
+                    <p>
+                        Conoce palabras, frases y expresiones básicas de las principales lenguas originarias mediante
+                        una experiencia interactiva.
+                    </p>
+
+                    <div class="d-flex flex-wrap gap-3 mt-4">
+
+                        <a href="lenguas.html" class="btn btnExplorar">
+
+                            <i class="fa-solid fa-language"></i>
+
+                            Explorar Lenguas
+
+                        </a>
+
+                        <a href="audios.html" class="btn btnMapa">
+
+                            <i class="fa-solid fa-volume-high"></i>
+
+                            Escuchar Audios
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <div class="col-lg-5 text-center">
+
+                    <img src="../assets/img/aprendamos.jpg" class="img-fluid personajeAprender" alt="Aprender">
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+    <section class="progresoGeneral py-5">
+
+        <div class="container">
+
+            <div class="row">
+
+                <div class="col-lg-8">
+
+                    <h4>
+
+                        Tu progreso de aprendizaje
+
+                    </h4>
+
+                    <div class="progress">
+
+                        <div id="barraAprendizaje" class="progress-bar progress-bar-striped progress-bar-animated"
+                            style="width:15%">
+
+                            15%
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="col-lg-4 text-center">
+
+                    <div class="insigniaRapida">
+
+                        🏅 Explorador Cultural
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+    <section class="selectorLenguas py-5">
+
+        <div class="container">
+
+            <h2 class="text-center mb-5">Selecciona una Lengua</h2>
+
+            <div class="row g-4 text-center">
+
+                <div class="col">
+                    <div class="lenguaActiva seleccionarLengua" data-lengua="quechua"><img
+                            src="../assets/img/quechua.png">
+                        <h4>Quechua</h4>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="lenguaActiva seleccionarLengua" data-lengua="aymara"><img
+                            src="../assets/img/aymara.png">
+                        <h4>Aimara</h4>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="lenguaActiva seleccionarLengua" data-lengua="ashaninka"><img
+                            src="../assets/img/ashaninka.png">
+                        <h4>Asháninka</h4>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="lenguaActiva seleccionarLengua" data-lengua="awajun"><img
+                            src="../assets/img/awajun.jpg">
+                        <h4>Awajún</h4>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="lenguaActiva seleccionarLengua" data-lengua="shipibo"><img
+                            src="../assets/img/shipibo.jpg">
+                        <h4>Shipibo</h4>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="py-5">
+
+        <div class="container">
+
+            <div class="d-flex justify-content-between align-items-center flex-wrap mb-4">
+
+                <h2>
+
+                    👋 Saludos Básicos
+
+                </h2>
+
+                <span class="badge bg-success fs-6">
+
+                    Nivel Básico
+
+                </span>
+
+            </div>
+
+            <div class="row g-4">
+
+                <div class="col-md-4">
+                    <div class="palabra tarjetaAprendizaje" data-audio="rimaykullayki">
+                        <h3>Rimaykullayki</h3>
+                        <p>Hola</p>
+                        <button class="btn btnAudio"><i class="fa-solid fa-volume-high"></i> Escuchar</button>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="palabra tarjetaAprendizaje" data-audio="Allin p'unchay">
+                        <h3>Allin p'unchay</h3>
+                        <p>Buenos días</p>
+                        <button class="btn btnAudio"><i class="fa-solid fa-volume-high"></i> Escuchar</button>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="palabra tarjetaAprendizaje" data-audio="Sulpayki">
+                        <h3>Sulpayki</h3>
+                        <p>Gracias</p>
+                        <button class="btn btnAudio"><i class="fa-solid fa-volume-high"></i> Escuchar</button>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="fondoClaro py-5">
+
+        <div class="container">
+
+            <h2 class="mb-4">🔢 Números</h2>
+
+            <div class="row g-4 text-center">
+
+                <div class="col-md-2">
+                    <div class="numeroCard">
+                        <h2>1</h2>
+                        <h4>Huk</h4>
+                    </div>
+                </div>
+                <div class="col-md-2">
+                    <div class="numeroCard">
+                        <h2>2</h2>
+                        <h4>Iskay</h4>
+                    </div>
+                </div>
+                <div class="col-md-2">
+                    <div class="numeroCard">
+                        <h2>3</h2>
+                        <h4>Kimsa</h4>
+                    </div>
+                </div>
+                <div class="col-md-2">
+                    <div class="numeroCard">
+                        <h2>4</h2>
+                        <h4>Tawa</h4>
+                    </div>
+                </div>
+                <div class="col-md-2">
+                    <div class="numeroCard">
+                        <h2>5</h2>
+                        <h4>Pichqa</h4>
+                    </div>
+                </div>
+                <div class="col-md-2">
+                    <div class="numeroCard">
+                        <h2>6</h2>
+                        <h4>Suqta</h4>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="py-5">
+
+        <div class="container">
+
+            <h2 class="mb-4">🎨 Colores</h2>
+
+            <div class="row g-4 text-center">
+
+                <div class="col-md-3">
+                    <div class="colorCard rojo">
+                        <h4>Puka</h4>
+                        <p>Rojo</p>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="colorCard verde">
+                        <h4>Q'omer</h4>
+                        <p>Verde</p>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="colorCard amarillo">
+                        <h4>Q'illu</h4>
+                        <p>Amarillo</p>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="colorCard azul">
+                        <h4>Anqas</h4>
+                        <p>Azul</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!--================ PARTE 2 (NUEVO) =================-->
+
+    <section class="py-5">
+
+        <div class="container">
+
+            <h2 class="mb-4">🐾 Animales</h2>
+
+            <div class="row g-4 text-center">
+
+                <div class="col-md-4">
+                    <div class="palabra">
+                        <h3>Allqu</h3>
+                        <p>Perro</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="palabra">
+                        <h3>Misi</h3>
+                        <p>Gato</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="palabra">
+                        <h3>Wallpa</h3>
+                        <p>Gallina</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="py-5 fondoClaro">
+
+        <div class="container">
+
+            <h2 class="mb-4">🍲 Comidas</h2>
+
+            <div class="row g-4 text-center">
+
+                <div class="col-md-4">
+                    <div class="palabra">
+                        <h3>Wayk'u</h3>
+                        <p>Comida</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="palabra">
+                        <h3>Api</h3>
+                        <p>Bebida tradicional</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="palabra">
+                        <h3>Chicha</h3>
+                        <p>Bebida de maíz</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+    <section class="pronunciacion py-5">
+
+        <div class="container">
+
+            <div class="text-center mb-5">
+
+                <span class="subtitulo">
+                    Escucha y Repite
+                </span>
+
+                <h2 class="tituloSeccion">
+                    🔊 Practica tu pronunciación
+                </h2>
+
+                <p>
+                    Escucha la pronunciación de palabras básicas y repítelas para mejorar tu aprendizaje.
+                </p>
+
+            </div>
+
+            <div class="row g-4">
+
+                <!-- Hola -->
+                <div class="col-lg-3 col-md-6">
+
+                    <div class="audioCard">
+
+                        <i class="fa-solid fa-volume-high iconoAudio"></i>
+
+                        <h4>Rimaykullayki</h4>
+
+                        <p>Hola</p>
+
+                        <audio id="audioHola" src="../media/audios/rimaykullayki.mp3"></audio>
+
+                        <button class="btn btnExplorar w-100" onclick="document.getElementById('audioHola').play()">
+
+                            Escuchar
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <!-- Buenos días -->
+                <div class="col-lg-3 col-md-6">
+
+                    <div class="audioCard">
+
+                        <i class="fa-solid fa-volume-high iconoAudio"></i>
+
+                        <h4>Allin P'unchay</h4>
+
+                        <p>Buenos días</p>
+
+                        <audio id="audioDias" src="../assets/audios/buenos dias.mp3"></audio>
+
+                        <button class="btn btnExplorar w-100" onclick="document.getElementById('audioDias').play()">
+
+                            Escuchar
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <!-- Gracias -->
+                <div class="col-lg-3 col-md-6">
+
+                    <div class="audioCard">
+
+                        <i class="fa-solid fa-volume-high iconoAudio"></i>
+
+                        <h4>Sulpayki</h4>
+
+                        <p>Gracias</p>
+
+                        <audio id="audioGracias" src="../assets/audios/gracias.mp3"></audio>
+
+                        <button class="btn btnExplorar w-100" onclick="document.getElementById('audioGracias').play()">
+
+                            Escuchar
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <!-- ¿Cómo estás? -->
+                <div class="col-lg-3 col-md-6">
+
+                    <div class="audioCard">
+
+                        <i class="fa-solid fa-volume-high iconoAudio"></i>
+
+                        <h4>Imaynallan kashanki</h4>
+
+                        <p>¿Cómo estás?</p>
+
+                        <audio id="audioComo" src="../assets/audios/como estas.mp3"></audio>
+
+                        <button class="btn btnExplorar w-100" onclick="document.getElementById('audioComo').play()">
+
+                            Escuchar
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+    <section class="retoDelDia py-5">
+
+        <div class="container">
+
+            <div class="retoCaja text-center">
+
+                <h2>
+
+                    🎯 Reto del día
+
+                </h2>
+
+                <p>
+
+                    Aprende cinco palabras nuevas y obtén una insignia virtual.
+
+                </p>
+
+                <button id="btnCompletar" class="btn btnExplorar">
+
+                    Completar reto
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+    <section class="siguientePaso py-5">
+
+        <div class="container text-center">
+
+            <h2>
+
+                ¿Listo para practicar?
+
+            </h2>
+
+            <p>
+
+                Ahora escucha la pronunciación y pon a prueba tus conocimientos.
+
+            </p>
+
+            <div class="d-flex justify-content-center gap-3 flex-wrap">
+
+                <a href="audios.html" class="btn btnExplorar">
+
+                    Ir a Audios
+
+                </a>
+
+                <a href="juegos.html" class="btn btnMapa">
+
+                    Ir a Juegos
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+    <footer class="footer">
+
+        <div class="container">
+
+            <div class="row">
+
+                <div class="col-lg-4">
+                    <h3>Voces del Perú</h3>
+                    <p>Proyecto educativo para preservar lenguas originarias.</p>
+                </div>
+
+                <div class="col-lg-4">
+                    <h4>Enlaces</h4>
+                    <ul>
+                        <li><a href="../index.html">Inicio</a></li>
+                        <li><a href="lenguas.html">Lenguas</a></li>
+                        <li><a href="aprender.html">Aprender</a></li>
+                        <li><a href="juegos.html">Juegos</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-4">
+                    <h4>Redes</h4>
+                    <div class="redes">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+
+            </div>
+
+            <hr>
+            <p class="text-center"> © 2026 Voces del Perú. Proyecto Educativo sobre Lenguas Originarias del Perú. Todos
+                los Derechos Reservados.</p>
+
+        </div>
+
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+    <script>
+        AOS.init({ duration: 1000, once: true });
+    </script>
+
+    <script src="../js/aprender.js"></script>
+    <script src="../js/progreso.js"></script>
+
+</body>
+
+</html>

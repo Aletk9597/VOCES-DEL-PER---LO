@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Logros | Voces del Perú</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link rel="stylesheet" href="../css/estilos.css">
+    <link rel="stylesheet" href="../css/logros.css">
+    <link rel="icon" type="image/png" href="../assets/icons/logoicon.ico">
+
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top menuPrincipal">
+
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="../index.html">
+
+                <img src="../assets/img/logo.png" class="logo" alt="Logo">
+
+                <div class="ms-3">
+
+                    <h3>VOCES DEL PERÚ</h3>
+
+                    <small>Lenguas Originarias</small>
+
+                </div>
+
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+
+
+            <div class="collapse navbar-collapse" id="menu">
+
+
+                <ul class="navbar-nav ms-auto">
+
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="../index.html">
+                            Inicio
+                        </a>
+                    </li>
+
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="lenguas.html">
+                            Lenguas
+                        </a>
+                    </li>
+
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="aprender.html">
+                            Aprender
+                        </a>
+                    </li>
+
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="audios.html">
+                            Audios
+                        </a>
+                    </li>
+
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="juegos.html">
+                            Juegos
+                        </a>
+                    </li>
+
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="mapa.html">
+                            Mapa
+                        </a>
+                    </li>
+
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="logros.html">
+                            Logros
+                        </a>
+                    </li>
+
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="cultura.html">
+                            Cultura
+                        </a>
+                    </li>
+
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="diccionario.html">
+                            Diccionario
+                        </a>
+                    </li>
+
+
+                </ul>
+
+
+            </div>
+
+
+        </div>
+
+    </nav>
+
+    <section class="logrosHero text-center">
+
+
+        <div class="container">
+
+
+            <h1>
+                🏆 Tus Logros
+            </h1>
+
+            <p>
+                Aprende lenguas originarias y desbloquea nuevas insignias
+            </p>
+
+            <div class="panelProgreso mt-4">
+
+
+                <h3>
+                    🌎 Progreso del Explorador
+                </h3>
+
+                <p>
+
+                    Puntos acumulados:
+
+                    <strong id="puntosUsuario">
+                        0
+                    </strong>
+
+                </p>
+
+
+
+
+                <p>
+
+                    Nivel:
+
+                    <strong id="nivelUsuario">
+                        Principiante
+                    </strong>
+
+                </p>
+
+
+
+
+                <div class="progress">
+
+
+                    <div id="barraProgreso" class="progress-bar" style="width:0%">
+
+                        0%
+
+                    </div>
+
+
+                </div>
+
+
+            </div>
+
+
+
+        </div>
+
+
+    </section>
+
+    <section class="container py-5">
+
+
+        <div class="text-center mb-5">
+
+
+            <h2 class="tituloSeccion">
+                Insignias de Aprendizaje
+            </h2>
+
+
+            <p>
+                Completa actividades para desbloquear todos los logros.
+            </p>
+
+
+        </div>
+
+        <div class="row g-4">
+
+
+
+            <div class="col-md-4">
+
+
+                <div class="logroCard desbloqueado">
+
+
+                    <div class="iconoLogro">
+                        🥇
+                    </div>
+
+
+                    <h3>
+                        Primer Paso
+                    </h3>
+
+
+                    <p>
+                        Aprendiste tus primeras palabras originarias.
+                    </p>
+
+
+                </div>
+
+
+            </div>
+
+
+
+
+
+            <div class="col-md-4">
+
+
+                <div class="logroCard desbloqueado">
+
+
+                    <div class="iconoLogro">
+                        🧠
+                    </div>
+
+
+                    <h3>
+                        Memoria Activa
+                    </h3>
+
+
+                    <p>
+                        Completaste el juego de memoria.
+                    </p>
+
+
+                </div>
+
+
+            </div>
+
+
+
+
+
+            <div class="col-md-4">
+
+
+                <div class="logroCard bloqueado">
+
+
+                    <div class="iconoLogro">
+                        ✍️
+                    </div>
+
+
+                    <h3>
+                        Escritor Andino
+                    </h3>
+
+
+                    <p>
+                        Completa desafíos de palabras.
+                    </p>
+
+
+                </div>
+
+
+            </div>
+
+            <div class="col-md-4">
+
+
+                <div class="logroCard bloqueado">
+
+
+                    <div class="iconoLogro">
+                        🏆
+                    </div>
+
+
+                    <h3>
+                        Maestro Lingüista
+                    </h3>
+
+
+                    <p>
+                        Aprende vocabulario de varias lenguas.
+                    </p>
+
+
+                </div>
+
+
+            </div>
+
+
+
+
+
+            <div class="col-md-4">
+
+
+                <div class="logroCard bloqueado">
+
+
+                    <div class="iconoLogro">
+                        🌎
+                    </div>
+
+
+                    <h3>
+                        Explorador Cultural
+                    </h3>
+
+
+                    <p>
+                        Explora todas las secciones.
+                    </p>
+
+
+                </div>
+
+
+            </div>
+
+            <div class="col-md-4">
+
+
+                <div class="logroCard bloqueado">
+
+
+                    <div class="iconoLogro">
+                        🎮
+                    </div>
+
+
+                    <h3>
+                        Jugador Experto
+                    </h3>
+
+
+                    <p>
+                        Completa todos los retos interactivos.
+                    </p>
+
+
+                </div>
+
+
+            </div>
+
+
+
+        </div>
+
+
+    </section>
+
+    <footer class="footer">
+
+        <div class="container">
+            <div class="row gy-4">
+                <div class="col-lg-4">
+                    <img src="../assets/img/logo.png" class="footerLogo">
+                    <h3>
+                        VOCES DEL PERÚ
+                    </h3>
+                    <p>
+                        Plataforma educativa dedicada a la preservación de las lenguas originarias del Perú.
+                    </p>
+                </div>
+                <div class="col-lg-2">
+
+                    <h4>
+                        Explorar
+                    </h4>
+
+                    <ul>
+
+                        <li><a href="../index.html">Inicio</a></li>
+
+                        <li><a href="lenguas.html">Lenguas</a></li>
+
+                        <li><a href="aprender.html">Aprender</a></li>
+
+                        <li><a href="audios.html">Audios</a></li>
+
+                        <li><a href="juegos.html">Juegos</a></li>
+
+                    </ul>
+
+
+                </div>
+
+                <div class="col-lg-2">
+
+                    <h4>
+                        Más
+                    </h4>
+                    <ul>
+
+                        <li><a href="mapa.html">Mapa</a></li>
+
+                        <li><a href="logros.html">Logros</a></li>
+
+                        <li><a href="cultura.html">Cultura</a></li>
+
+                    </ul>
+
+                </div>
+
+                <div class="col-lg-4">
+
+
+                    <h4>
+                        Contacto
+                    </h4>
+
+
+                    <p>
+                        <i class="fa-solid fa-envelope"></i>
+                        vocesdelperu@educacion.pe
+                    </p>
+
+
+                    <p>
+                        <i class="fa-solid fa-phone"></i>
+                        +51 999 999 999
+                    </p>
+
+
+
+                </div>
+
+            </div>
+            <hr>
+            <div class="text-center">
+
+                © 2026 Voces del Perú. Proyecto Educativo sobre Lenguas Originarias del Perú. Todos los Derechos
+                Reservados.
+
+            </div>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/logros.js"></script>
+    <script src="../js/progreso.js"></script>
+</body>
+
+</html>

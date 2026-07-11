@@ -1,0 +1,614 @@
+:root {
+    --rojo: #C62828;
+    --naranja: #F57C00;
+    --amarillo: #F9A825;
+    --verde: #2E7D32;
+    --crema: #FFF8E1;
+    --blanco: #fff;
+
+    --gradiente: linear-gradient(135deg, #C62828, #F57C00, #F9A825);
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: var(--crema);
+
+    /* 🔥 ESTO EVITA QUE EL HEADER TAPE TODO */
+    padding-top: 110px;
+}
+
+.menuPrincipal {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+
+    background: rgba(0, 0, 0, .85);
+    backdrop-filter: blur(10px);
+}
+
+.bannerLenguas {
+    margin-top: 0;
+    /* ❌ quitamos conflicto */
+    min-height: 520px;
+
+    background:
+        linear-gradient(rgba(13, 71, 161, .75),
+            rgba(183, 28, 28, .75)),
+        url("../media/img/lengua.jpg") center/cover no-repeat;
+
+    display: flex;
+    align-items: center;
+    color: #fff;
+}
+
+.overlayBanner {
+    width: 100%;
+    padding: 80px 0;
+}
+
+.bannerLenguas h1 {
+    font-size: 3rem;
+    font-weight: 800;
+    animation: subir 1s ease;
+}
+
+.bannerLenguas p {
+    font-size: 1.1rem;
+    max-width: 650px;
+}
+
+/* ================= SUBTÍTULO ================= */
+.subtitulo {
+    display: inline-block;
+    background: var(--amarillo);
+    color: white;
+    padding: 8px 22px;
+    border-radius: 40px;
+    font-weight: bold;
+    animation: latido 2s infinite;
+}
+
+/*==================================================
+    BUSCADOR DE LENGUAS
+==================================================*/
+
+.buscadorLenguas {
+
+    background: rgba(255, 255, 255, .15);
+
+    backdrop-filter: blur(18px);
+
+    border-radius: 25px;
+
+    padding: 35px;
+
+    border: 1px solid rgba(255, 255, 255, .25);
+
+    box-shadow: 0 20px 40px rgba(0, 0, 0, .25);
+
+    animation: subir 1s ease;
+
+}
+
+.buscadorLenguas h3 {
+
+    color: #fff;
+
+    font-weight: 700;
+
+}
+
+.buscadorLenguas input {
+
+    border-radius: 12px;
+
+    height: 50px;
+
+}
+
+.buscadorLenguas select {
+
+    height: 50px;
+
+    border-radius: 12px;
+
+}
+
+#contadorLenguas {
+
+    color: #FFD54F;
+
+    font-weight: 800;
+
+    font-size: 40px;
+
+}
+
+/*==================================================
+        TARJETAS
+==================================================*/
+
+.cardLengua {
+
+    border-radius: 22px;
+
+    overflow: hidden;
+
+    background: #fff;
+
+    transition: .45s;
+
+    box-shadow: 0 12px 30px rgba(0, 0, 0, .12);
+
+    height: 100%;
+
+    position: relative;
+
+}
+
+.cardLengua:hover {
+
+    transform: translateY(-12px);
+
+    box-shadow: 0 25px 45px rgba(0, 0, 0, .25);
+
+}
+
+.cardLengua img {
+
+    width: 100%;
+
+    height: 240px;
+
+    object-fit: cover;
+
+    transition: .6s;
+
+}
+
+.cardLengua:hover img {
+
+    transform: scale(1.08);
+
+}
+
+.contenidoLengua {
+
+    padding: 25px;
+
+}
+
+.contenidoLengua h3 {
+
+    color: #C62828;
+
+    font-weight: 700;
+
+    margin-bottom: 15px;
+
+}
+
+.contenidoLengua p {
+
+    margin-bottom: 10px;
+
+    color: #555;
+
+}
+
+.contenidoLengua i {
+
+    color: #F57C00;
+
+    margin-right: 8px;
+
+}
+
+/*==================================================
+      BOTÓN APRENDER
+==================================================*/
+
+.btnAprender {
+
+    width: 100%;
+
+    margin-top: 15px;
+
+}
+
+.btnAprender:hover {
+
+    transform: translateY(-4px);
+
+}
+
+/*==================================================
+      EFECTO SOBRE TARJETAS
+==================================================*/
+
+.cardLengua::before {
+
+    content: "";
+
+    position: absolute;
+
+    width: 100%;
+
+    height: 6px;
+
+    background: linear-gradient(90deg, #C62828, #F57C00, #F9A825, #2E7D32);
+
+    top: 0;
+
+    left: 0;
+
+}
+
+/*==================================================
+     MENSAJE SIN RESULTADOS
+==================================================*/
+
+#sinResultados {
+
+    border-radius: 15px;
+
+    font-size: 18px;
+
+}
+
+/*==================================================
+      ESTADÍSTICAS
+==================================================*/
+
+.estadistica {
+
+    transition: .4s;
+
+}
+
+.estadistica:hover {
+
+    transform: translateY(-10px);
+
+}
+
+.estadistica h2 {
+
+    font-size: 55px;
+
+    color: #F57C00;
+
+    font-weight: 800;
+
+}
+
+/*==================================================
+     CURIOSIDADES
+==================================================*/
+
+.datoCurioso {
+
+    display: flex;
+
+    align-items: center;
+
+    margin-bottom: 18px;
+
+}
+
+.datoCurioso i {
+
+    width: 55px;
+
+    height: 55px;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    border-radius: 50%;
+
+    background: linear-gradient(45deg, #C62828, #F57C00);
+
+    color: #fff;
+
+    margin-right: 15px;
+
+    font-size: 22px;
+
+}
+
+/*==================================================
+      ANIMACIONES
+==================================================*/
+
+@keyframes subir {
+
+    from {
+
+        opacity: 0;
+
+        transform: translateY(40px);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: translateY(0);
+
+    }
+
+}
+
+.card-lengua {
+
+    animation: subir .8s ease;
+
+}
+
+/*==================================================
+       RESPONSIVE TABLET
+==================================================*/
+
+@media(max-width:991px) {
+
+    .bannerLenguas {
+
+        padding-top: 120px;
+
+    }
+
+    .buscadorLenguas {
+
+        margin-top: 35px;
+
+    }
+
+    .cardLengua img {
+
+        height: 220px;
+
+    }
+
+}
+
+/*==================================================
+       RESPONSIVE CELULAR
+==================================================*/
+
+@media(max-width:768px) {
+
+    .bannerLenguas {
+
+        text-align: center;
+
+    }
+
+    .bannerLenguas h1 {
+
+        font-size: 34px;
+
+    }
+
+    .buscadorLenguas {
+
+        padding: 25px;
+
+    }
+
+    .cardLengua {
+
+        margin-bottom: 25px;
+
+    }
+
+    .contenidoLengua {
+
+        padding: 20px;
+
+    }
+
+    .estadistica {
+
+        margin-bottom: 30px;
+
+    }
+
+}
+
+/*==================================================
+        CELULARES PEQUEÑOS
+==================================================*/
+
+@media(max-width:480px) {
+
+    .bannerLenguas h1 {
+
+        font-size: 28px;
+
+    }
+
+    #contadorLenguas {
+
+        font-size: 32px;
+
+    }
+
+    .cardLengua img {
+
+        height: 200px;
+
+    }
+
+    .buscadorLenguas {
+
+        padding: 18px;
+
+    }
+
+}
+
+/* ================= CURIOSIDADES ================= */
+.curiosidades {
+    background: #fff;
+}
+
+.datoCurioso {
+    display: flex;
+    gap: 18px;
+    margin: 20px 0;
+    padding: 18px;
+
+    border-left: 5px solid var(--naranja);
+    background: #FFF8F1;
+    border-radius: 10px;
+
+    transition: .3s;
+}
+
+.datoCurioso:hover {
+    transform: translateX(10px);
+    background: #fff3e0;
+}
+
+/* ================= ESTADÍSTICAS ================= */
+.estadisticasLenguas {
+    background: linear-gradient(135deg, var(--rojo), #E65100);
+    padding: 80px 0;
+    color: white;
+}
+
+.estadistica {
+    transition: .3s;
+}
+
+.estadistica:hover {
+    transform: translateY(-10px);
+}
+
+.estadistica h2 {
+    font-size: 3rem;
+    font-weight: 900;
+    text-shadow: 0 5px 12px rgba(0, 0, 0, .3);
+}
+
+/* ================= CTA ================= */
+.ctaLenguas {
+    position: relative;
+    overflow: hidden;
+    background: #FFF3E0;
+    padding: 90px 0;
+}
+
+.ctaLenguas::before {
+    content: "";
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    background: rgba(198, 40, 40, .08);
+    top: -120px;
+    left: -120px;
+}
+
+.ctaLenguas::after {
+    content: "";
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    background: rgba(249, 168, 37, .12);
+    bottom: -120px;
+    right: -120px;
+}
+
+@keyframes subir {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes latido {
+
+    0%,
+    100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.05);
+    }
+}
+
+@media(max-width:992px) {
+
+    body {
+        padding-top: 130px;
+    }
+
+    .bannerLenguas {
+        text-align: center;
+        min-height: auto;
+        padding: 80px 0;
+    }
+
+    .bannerLenguas h1 {
+        font-size: 2.4rem;
+    }
+}
+
+@media(max-width:768px) {
+
+    .cardLengua img {
+        height: 220px;
+    }
+
+    .estadistica {
+        margin-bottom: 30px;
+    }
+
+    .ctaLenguas {
+        text-align: center;
+    }
+}
+
+.mostrar {
+
+    animation: aparecer .6s ease;
+
+}
+
+@keyframes aparecer {
+
+    from {
+
+        opacity: 0;
+        transform: translateY(20px);
+
+    }
+
+    to {
+
+        opacity: 1;
+        transform: translateY(0);
+
+    }
+
+}
+
+.ocultar {
+
+    display: none;
+
+}
